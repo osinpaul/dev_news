@@ -1,0 +1,6 @@
+.vercel/
+.env
+.env.*
+__pycache__/
+*.tmp
+update_archive.py
